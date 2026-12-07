@@ -1,0 +1,21 @@
+{
+  "name": "playwright_test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:dev": "cross-env NODE_ENV=dev dotenv -e .env playwright test",
+    "test:stage": "cross-env NODE_ENV=stage dotenv -e .env playwright test",
+    "test:prod": "cross-env NODE_ENV=prod dotenv -e .env playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6",
+    "cross-env": "^10.1.0",
+    "dotenv": "^18.0.10"
+  }
+}
